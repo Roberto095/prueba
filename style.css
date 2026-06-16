@@ -1,0 +1,33 @@
+body {
+    background-color: #111111;
+    color: #00ffcc;
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.card {
+    background-color: #222222;
+    border: 2px solid #555555;
+    padding: 30px 50px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 20px rgba(0, 255, 204, 0.2);
+    text-align: center;
+    cursor: pointer; 
+    transition: all 0.3s ease; 
+}
+
+h1 {
+    margin: 0 0 15px 0;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: #00ffcc;
+}
+
+p {
+    font-size: 1.1rem;
+    margin: 0;
+}
